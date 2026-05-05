@@ -21,56 +21,56 @@ offset_bottom = 40.0
 layout_mode = 2
 columns = 4
 
-[node name="TextureButton" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=398099465]
+[node name="PriestessBtn" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=398099465]
 custom_minimum_size = Vector2(280, 280)
 layout_mode = 2
 texture_normal = ExtResource("2_x0k4l")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="TextureButton2" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=910827428]
+[node name="PriestBtn2" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=910827428]
 custom_minimum_size = Vector2(280, 280)
 layout_mode = 2
 texture_normal = ExtResource("3_mxb7q")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="TextureButton3" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=1602700792]
+[node name="ArcheressBtn" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=1602700792]
 custom_minimum_size = Vector2(280, 280)
 layout_mode = 2
 texture_normal = ExtResource("4_kjwij")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="TextureButton4" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=1752316822]
+[node name="ArcherBtn" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=1752316822]
 custom_minimum_size = Vector2(280, 280)
 layout_mode = 2
 texture_normal = ExtResource("5_sxjpy")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="TextureButton5" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=1783247490]
+[node name="WitchBtn" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=1783247490]
 custom_minimum_size = Vector2(280, 280)
 layout_mode = 2
 texture_normal = ExtResource("6_w7eue")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="TextureButton6" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=755832281]
+[node name="WizardBtn" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=755832281]
 custom_minimum_size = Vector2(280, 280)
 layout_mode = 2
 texture_normal = ExtResource("7_ud5dw")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="TextureButton7" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=346480632]
+[node name="ShieldMaidenBtn" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=346480632]
 custom_minimum_size = Vector2(280, 280)
 layout_mode = 2
 texture_normal = ExtResource("8_l5g1m")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="TextureButton8" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=57383398]
+[node name="WarriorBtn" type="TextureButton" parent="VBoxContainer/GridContainer" unique_id=57383398]
 custom_minimum_size = Vector2(280, 280)
 layout_mode = 2
 texture_normal = ExtResource("9_oh2f5")
@@ -86,11 +86,12 @@ horizontal_alignment = 1
 layout_mode = 2
 text = "Jogar!"
 
-[connection signal="pressed" from="VBoxContainer/GridContainer/TextureButton" to="." method="_on_texture_button_pressed" binds= ["cleriga"]]
-[connection signal="pressed" from="VBoxContainer/GridContainer/TextureButton2" to="." method="_on_texture_button_pressed" binds= ["clerigo"]]
-[connection signal="pressed" from="VBoxContainer/GridContainer/TextureButton3" to="." method="_on_texture_button_pressed" binds= ["arqueria"]]
-[connection signal="pressed" from="VBoxContainer/GridContainer/TextureButton4" to="." method="_on_texture_button_pressed" binds= ["arqueiro"]]
-[connection signal="pressed" from="VBoxContainer/GridContainer/TextureButton5" to="." method="_on_texture_button_pressed" binds= ["maga"]]
-[connection signal="pressed" from="VBoxContainer/GridContainer/TextureButton6" to="." method="_on_texture_button_pressed" binds= ["mago"]]
-[connection signal="pressed" from="VBoxContainer/GridContainer/TextureButton7" to="." method="_on_texture_button_pressed" binds= ["guerreira"]]
-[connection signal="pressed" from="VBoxContainer/GridContainer/TextureButton8" to="." method="_on_texture_button_pressed" binds= ["guerreiro"]]
+[connection signal="pressed" from="VBoxContainer/GridContainer/PriestessBtn" to="." method="_on_texture_button_pressed" binds= ["cleriga"]]
+[connection signal="pressed" from="VBoxContainer/GridContainer/PriestBtn2" to="." method="_on_texture_button_pressed" binds= ["clerigo"]]
+[connection signal="pressed" from="VBoxContainer/GridContainer/ArcheressBtn" to="." method="_on_texture_button_pressed" binds= ["arqueria"]]
+[connection signal="pressed" from="VBoxContainer/GridContainer/ArcherBtn" to="." method="_on_texture_button_pressed" binds= ["arqueiro"]]
+[connection signal="pressed" from="VBoxContainer/GridContainer/WitchBtn" to="." method="_on_texture_button_pressed" binds= ["maga"]]
+[connection signal="pressed" from="VBoxContainer/GridContainer/WizardBtn" to="." method="_on_texture_button_pressed" binds= ["mago"]]
+[connection signal="pressed" from="VBoxContainer/GridContainer/ShieldMaidenBtn" to="." method="_on_texture_button_pressed" binds= ["guerreira"]]
+[connection signal="pressed" from="VBoxContainer/GridContainer/WarriorBtn" to="." method="_on_texture_button_pressed" binds= ["guerreiro"]]
+[connection signal="pressed" from="VBoxContainer/ConfirmButton" to="." method="_on_confirm_button_pressed"]
